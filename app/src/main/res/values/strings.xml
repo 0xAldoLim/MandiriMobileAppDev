@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Mandiri News</string>
+    <string name="app_mark">MN</string>
+    <string name="tagline">Berita finansial dan teknologi terkini</string>
+    <string name="headline_title">Headline Berita</string>
+    <string name="all_news_title">Semua Berita</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="empty_title">Belum ada berita</string>
+    <string name="empty_body">Tarik layar ke bawah untuk memuat ulang.</string>
+    <string name="error_title">Berita belum dapat dimuat</string>
+    <string name="news_meta">%1$s  •  %2$s</string>
+    <string name="description_fallback">Ringkasan berita belum tersedia.</string>
+    <string name="content_fallback">Pratinjau isi berita belum tersedia. Buka artikel asli untuk membaca selengkapnya.</string>
+    <string name="written_by">Ditulis oleh %1$s</string>
+    <string name="read_more">Baca Selengkapnya</string>
+    <string name="detail_title">Detail Berita</string>
+    <string name="link_unavailable">Tautan artikel tidak tersedia.</string>
+    <string name="browser_unavailable">Tidak ada aplikasi yang dapat membuka tautan.</string>
+    <string name="powered_by">Powered by NewsAPI</string>
+    <string name="news_image">Gambar berita</string>
+</resources>

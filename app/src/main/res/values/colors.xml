@@ -1,0 +1,10 @@
+<resources>
+    <color name="mandiri_navy">#003D79</color>
+    <color name="mandiri_navy_dark">#002B57</color>
+    <color name="mandiri_yellow">#FFC107</color>
+    <color name="background">#F6F8FB</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#172033</color>
+    <color name="text_secondary">#657086</color>
+    <color name="placeholder">#DCE3EC</color>
+</resources>
