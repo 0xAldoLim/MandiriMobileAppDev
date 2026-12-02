@@ -1,6 +1,6 @@
-# Mandiri News - Mobile Apps Developer Final Task
+# Mandiri News
 
-Mandiri News is an original Android news reader created for the Bank Mandiri Project Based Internship final task. It presents business headlines and a continuously paginated finance/technology news feed using NewsAPI, with an interface inspired by Mandiri's navy and yellow color direction and an original “MN” mark.
+Mandiri News is an Android news reader I built as the final project of the Bank Mandiri x Rakamin Academy project-based internship for mobile app developers. It presents business headlines and a continuously paginated finance/technology news feed using NewsAPI, with an interface inspired by Mandiri's navy and yellow color direction and an original “MN” mark.
 
 ## Features
 
@@ -52,7 +52,7 @@ News content is powered by [NewsAPI](https://newsapi.org/).
 
 Unit tests cover date formatting fallbacks, null-safe DTO mapping, and pagination call/page guards.
 
-## Presentation notes
+## How it is built
 
 - **MVVM:** activities contain rendering and navigation only; asynchronous behavior and state live in `MainViewModel`.
 - **Retrofit:** the service models both required endpoints, while the repository maps transport models and converts failures into user-facing results.
